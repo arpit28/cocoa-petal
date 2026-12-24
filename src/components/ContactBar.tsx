@@ -5,7 +5,7 @@ import { Phone, MessageCircle } from "lucide-react";
 const PRIMARY_NUM = "919571743479";
 const PHONE_PRIMARY = "+919571743479";
 const INSTAGRAM = "https://www.instagram.com/cocoa__petal/";
-const FACEBOOK = "https://www.facebook.com/cocoa.petal.bakery";
+const FACEBOOK = "https://www.facebook.com/share/1A2uD53J3b/";
 
 export default function ContactBar() {
   const waLink = `https://wa.me/${PRIMARY_NUM}`;

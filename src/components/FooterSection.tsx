@@ -2,7 +2,7 @@ import { Phone, MessageCircle } from "lucide-react";
 
 const PRIMARY_NUM = "919571743479";
 const INSTAGRAM = "https://www.instagram.com/cocoa__petal/";
-const FACEBOOK = "https://www.facebook.com/cocoa.petal.bakery";
+const FACEBOOK = "https://www.facebook.com/share/1A2uD53J3b/";
 
 const InstagramIcon = () => (
   <svg
@@ -37,7 +37,7 @@ export default function FooterSection() {
                 href={INSTAGRAM}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-rose transition-colors"
+                className="w-10 h-10 rounded-full bg-gradient-to-tr from-amber-400 via-rose-500 to-fuchsia-600 text-white flex items-center justify-center hover:opacity-90 transition-opacity"
                 aria-label="Follow us on Instagram"
               >
                 <InstagramIcon />
@@ -46,7 +46,7 @@ export default function FooterSection() {
                 href={FACEBOOK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-rose transition-colors"
+                className="w-10 h-10 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:opacity-90 transition-opacity"
                 aria-label="Follow us on Facebook"
               >
                 <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
