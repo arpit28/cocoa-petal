@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/0ol4z7q8sbm2t.css","style"]
+:HL["/_next/static/media/13958cae6c93c43e-s.p.1h18_wedhzk4h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/22a701959b157a82-s.p.2o7m9ogm38dql.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/6bafae418e8a1b08-s.p.3o_v2fun1jzxk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9d036f80216c14ee-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/dd9dfc3601372168-s.p.43zbiuwnnoiok.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/1y4952ymly4c_.css","style"]
+:HL["/images/cakes/one_pound.webp","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"iyPt0NwmcOS2Xunh6RaIm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

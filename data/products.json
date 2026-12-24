@@ -1,0 +1,149 @@
+{
+  "cakes": {
+    "title": "Cakes",
+    "description": "From simple everyday designs to cakes for birthdays and special occasions. Our basic cake prices are listed below; customised designs may be priced differently.",
+    "note": "Prices are for basic designs. Please contact us with your reference or requirements for a customised cake quote.",
+    "flavours": [
+      "Vanilla",
+      "Pineapple",
+      "Mixed Fruit",
+      "Butterscotch",
+      "White Forest",
+      "Truffle",
+      "Red Velvet"
+    ],
+    "items": [
+      {
+        "flavours": ["Vanilla", "Pineapple", "Mixed Fruit"],
+        "prices": {
+          "bento": 180,
+          "one_pound": 250,
+          "two_pound": 450
+        }
+      },
+      {
+        "flavours": ["Butterscotch", "White Forest"],
+        "prices": {
+          "bento": 200,
+          "one_pound": 300,
+          "two_pound": 500
+        }
+      },
+      {
+        "flavours": ["Truffle", "Red Velvet"],
+        "prices": {
+          "bento": 300,
+          "one_pound": 500,
+          "two_pound": "—"
+        }
+      }
+    ]
+  },
+  "jar_cakes": {
+    "title": "Jar Cakes",
+    "description": "Layered desserts served in a 350 ml jar. Choose from chocolate, cookie-inspired, traditional and fruit flavours.",
+    "bestseller": "Rasmalai Jar Cake: our bestseller.",
+    "items": [
+      {
+        "flavour": "Chocolate",
+        "price": 200
+      },
+      {
+        "flavour": "Oreo",
+        "price": 200
+      },
+      {
+        "flavour": "Rasmalai",
+        "price": 200,
+        "is_bestseller": true
+      },
+      {
+        "flavour": "Red Velvet",
+        "price": 200
+      },
+      {
+        "flavour": "Mixed Fruit",
+        "price": 160
+      },
+      {
+        "flavour": "Pineapple",
+        "price": 160
+      }
+    ]
+  },
+  "dry_cakes": {
+    "title": "Dry Cakes",
+    "description": "A selection of tea-time style cakes, available in two sizes.",
+    "varieties": [
+      "Kesar Pista",
+      "Mawa Cake",
+      "Tutti Frutti",
+      "Banana Walnut"
+    ],
+    "prices": {
+      "small": 150,
+      "big": 250
+    }
+  },
+  "cookie_tins": {
+    "title": "Cookie Tins",
+    "description": "Cookies packed in tins, available in 250 g and 500 g sizes.",
+    "items": [
+      {
+        "variety": "Dark Chocolate",
+        "prices": {
+          "250g": 350,
+          "500g": 550
+        }
+      },
+      {
+        "variety": "Nutella & Dark Chocolate",
+        "prices": {
+          "250g": 450,
+          "500g": 650
+        }
+      }
+    ]
+  },
+  "brownies": {
+    "title": "Brownies",
+    "description": "An assorted box of four brownies, with a mix of flavours to choose from.",
+    "box_of_4_price": 450,
+    "flavours": [
+      "Dark Chocolate",
+      "Milk Chocolate",
+      "Biscoff",
+      "Nutella"
+    ]
+  },
+  "chocolate_bouquets": {
+    "title": "Chocolate Bouquets",
+    "description": "Chocolate bouquets for gifting, available in mini and larger arrangements.",
+    "items": [
+      {
+        "option": "Single Mini Chocolate Bouquet",
+        "price": 90
+      },
+      {
+        "option": "Double Mini Chocolate Bouquet",
+        "price": 120
+      },
+      {
+        "option": "Medium Chocolate Bouquet",
+        "price": 400
+      },
+      {
+        "option": "Large Chocolate Bouquet",
+        "price": 650
+      }
+    ]
+  },
+  "customised_hampers": {
+    "title": "Customised Hampers",
+    "description": "Made to order. Share your idea on Instagram or WhatsApp for a quote."
+  },
+  "customised_cakes": {
+    "title": "Customised Cakes",
+    "description": "Made to order. Share your idea on Instagram or WhatsApp for a quote."
+  }
+}
