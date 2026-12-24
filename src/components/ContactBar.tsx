@@ -18,7 +18,7 @@ export default function ContactBar() {
         aria-label="Quick contact options"
         className="fixed bottom-0 inset-x-0 z-50 flex md:hidden bg-white/95 backdrop-blur-md border-t border-cocoa/10 pb-[env(safe-area-inset-bottom)] shadow-2xl"
       >
-        <div className="grid grid-cols-3 w-full">
+        <div className="grid grid-cols-4 w-full">
           <a
             href={telLink}
             className="flex flex-col items-center justify-center py-4 text-cocoa hover:bg-cocoa/5 transition-colors min-h-[44px]"
